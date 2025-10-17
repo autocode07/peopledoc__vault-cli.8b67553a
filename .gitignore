@@ -1,0 +1,12 @@
+*.egg-info
+/.pytest_cache/
+__pycache__/
+build
+dist
+.coverage
+htmlcov
+.tox
+*.pyc
+/.vault-token
+/.vault.yml
+/.mypy_cache
